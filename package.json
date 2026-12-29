@@ -1,0 +1,23 @@
+{
+  "name": "@ares/models-profilation",
+  "version": "1.0.0",
+  "description": "Application user and profilation",
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "keywords": [
+    "profilation",
+    "application",
+    "user session",
+    "logging in"
+  ],
+  "dependencies": {
+    "@ares/core": "workspace:^",
+    "@ares/models-dbmodelling": "workspace:^"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  },
+  "type": "module"
+}
