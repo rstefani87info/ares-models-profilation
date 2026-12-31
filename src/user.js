@@ -1,4 +1,5 @@
 
+// eslint-disable-next-line no-unused-vars
 import roleDefinition from "./role.js";
 import profileDefinition from "./profile.js";
 import defaultIdentity from "../../dbModelling/src/defaultIdentity.js";

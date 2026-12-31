@@ -62,7 +62,9 @@ const groupDefinition = {
                 }
             ]
         },
+        // eslint-disable-next-line no-undef
         createdAt,
+        // eslint-disable-next-line no-undef
         updatedAt,
     ],
     "linkedProperties":[

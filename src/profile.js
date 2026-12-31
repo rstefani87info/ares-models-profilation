@@ -15,6 +15,7 @@ const profileDefinition = {
         "user details"
     ],
     "properties":[
+        // eslint-disable-next-line no-undef
         defaultIdentity,
         {
             "name": {"application":"nickname", "mysql":"nickname", "mongodb":"nickname"},
